@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday 🎂</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Page 1: Welcome -->
+  <section class="page active" id="page1">
+    <h1 class="title">Happy Birthday Rayhana 🎉</h1>
+
+<div class="video-wrapper">
+  <video id="birthdayVideo" autoplay muted loop playsinline preload="auto">
+    <source src="birthday-video.mp4" type="video/mp4">
+  </video>
+
+  <!-- sound button -->
+  <button class="sound-btn" onclick="toggleSound()">🔊</button>
+</div>
+
+
+    <button onclick="goToPage(2)">Start the fun 🎈</button>
+  </section>
+
+  <!-- Page 2 -->
+  <section class="page" id="page2">
+    <div class="card">
+      <h2>Dear Rayhana 💖</h2>
+      <p>
+        Another year older, another year cooler 😎  
+        May your cake be sweet and your smile endless 🎂✨
+      </p>
+    </div>
+    <button onclick="goToPage(3)">Play a game 🎮</button>
+  </section>
+
+  <!-- Page 3 -->
+  <section class="page" id="page3">
+    <h2>Find the Birthday Gift 🎁</h2>
+    <p>Only one box hides the surprise… choose wisely 😏</p>
+    <div class="gift-grid" id="giftGrid"></div>
+    <p id="gameMessage"></p>
+  </section>
+
+  <!-- Page 4 -->
+  <section class="page" id="page4">
+    <div class="emoji big">🎉🎂🎉</div>
+    <h2>You are amazing 💖</h2>
+    <p>Never stop being awesome ✨</p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
